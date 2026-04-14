@@ -1,13 +1,8 @@
 #!/bin/bash
 
-for d in ale interpreter; do
+for d in ale ale-tests interpreter interpreter-tests; do
 	echo "$d"
 	cd $d
-	git status
-	cd ..
-
-	echo "$d-tests"
-	cd $d-tests
 	git status
 	cd ..
 done
