@@ -6,6 +6,6 @@ for d in ale ale-tests interpreter interpreter-tests; do
 	echo $d
 	
 	cd $d
-	./apply_style.sh
+	./apply-style.sh
 	cd ..
 done
