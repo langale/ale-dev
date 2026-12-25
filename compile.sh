@@ -1,6 +1,8 @@
 #!/bin/bash
 
 function compile_project {
+	mkdir -p build-debug-logs build-debug
+	
 	cd build-debug-logs
 	cmake .. -DCMAKE_BUILD_TYPE=DebugWithLogs $1 $2
 	make -j4
