@@ -1,5 +1,6 @@
 ale
 ale-tests
+ale-profiling
 interpreter
 interpreter-tests
 coding-style
