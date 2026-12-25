@@ -1,6 +1,6 @@
 #!/bin/bash
 
-for d in ale ale-tests interpreter interpreter-tests; do
+for d in ale ale-profiling ale-tests interpreter interpreter-tests; do
 
 	echo "====================="
 	echo $d

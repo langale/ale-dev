@@ -37,6 +37,17 @@ for d in ale-tests; do
 	cd ..
 done
 
+for d in ale-profiling; do
+	echo "======================="
+	echo "$d"
+	echo "-----------------------"
+	cd $d
+
+	compile_project -DALE_DIR=$ALE_DIR
+
+	cd ..
+done
+
 for d in interpreter; do
 	echo "======================="
 	echo "$d"

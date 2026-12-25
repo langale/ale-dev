@@ -3,6 +3,7 @@ set -euo pipefail
 
 declare -A deps=(
 	[ale]=""
+	[ale-profiling]="ale"
 	[ale-tests]="ale"
 	[compiler]="ale"
 	[compiler-tests]="compiler"
