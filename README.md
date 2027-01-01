@@ -1,4 +1,4 @@
-# ale-dev
+# ale-env
 A series of scripts for a better organization of ALE ecosystem
 
 ## Unified CMake build
