@@ -11,5 +11,6 @@ for d in ale ale-tests ale-profiling interpreter interpreter-tests; do
 	cd $d
 	git pull
 	git switch -c $new_branch_name
+	git push -u origin $new_branch_name
 	cd ..
 done
