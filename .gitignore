@@ -4,3 +4,4 @@ ale-profiling
 interpreter
 interpreter-tests
 coding-style
+build-*/
